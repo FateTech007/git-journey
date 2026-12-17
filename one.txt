@@ -1,6 +1,10 @@
 one
 1
 
+<<<<<<< Updated upstream
 
 for stash
 >>>>>>> development
+=======
+hello
+
