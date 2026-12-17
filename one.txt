@@ -1,22 +1,3 @@
 one
 1
 
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-<<<<<<< Updated upstream
-
-for stash
->>>>>>> development
-=======
-hello
-
-=======
-hello
-
-another feature
->>>>>>> Stashed changes
-=======
-hello
-
-another feature
->>>>>>> Stashed changes
